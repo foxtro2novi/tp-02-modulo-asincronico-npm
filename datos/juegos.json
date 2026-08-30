@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "T.E.G. (Plan Táctico y Estratégico de la Guerra)",
+    "editorial": "Yetem",
+    "anio": 1976,
+    "jugadoresMin": 2,
+    "jugadoresMax": 6,
+    "categorias": ["Estrategia", "Guerra", "Tablero"],
+    "disponible": true
+  },
+  {
+    "titulo": "Estanciero",
+    "editorial": "ToyCo",
+    "anio": 1942,
+    "jugadoresMin": 2,
+    "jugadoresMax": 6,
+    "categorias": ["Economía", "Familiar", "Negociación"],
+    "disponible": true
+  },
+  {
+    "titulo": "Carrera de Mentes",
+    "editorial": "Ediciones de Mente",
+    "anio": 1986,
+    "jugadoresMin": 2,
+    "jugadoresMax": 20,
+    "categorias": ["Preguntas", "Cultura General", "Equipos"],
+    "disponible": false
+  },
+  {
+    "titulo": "Ludo Matic",
+    "editorial": "Habano",
+    "anio": 1960,
+    "jugadoresMin": 2,
+    "jugadoresMax": 4,
+    "categorias": ["Familiar", "Azar", "Carrera"],
+    "disponible": true
+  }
+]

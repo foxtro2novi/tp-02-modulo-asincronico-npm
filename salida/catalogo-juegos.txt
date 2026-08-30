@@ -1,0 +1,27 @@
+CATÁLOGO DE JUEGOS DE MESA
+--------------------------
+Cantidad de juegos: 4
+
+1. T.E.G. (Plan Táctico y Estratégico de la Guerra)
+  Editorial y año: Yetem (1976)
+  Participantes: 2 a 6
+  Categorías: Estrategia, Guerra, Tablero
+  Estado: Disponible
+
+2. Estanciero
+  Editorial y año: ToyCo (1942)
+  Participantes: 2 a 6
+  Categorías: Economía, Familiar, Negociación
+  Estado: Disponible
+
+3. Carrera de Mentes
+  Editorial y año: Ediciones de Mente (1986)
+  Participantes: 2 a 20
+  Categorías: Preguntas, Cultura General, Equipos
+  Estado: No disponible
+
+4. Ludo Matic
+  Editorial y año: Habano (1960)
+  Participantes: 2 a 4
+  Categorías: Familiar, Azar, Carrera
+  Estado: Disponible
